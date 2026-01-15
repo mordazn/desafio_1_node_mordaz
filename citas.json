@@ -1,0 +1,18 @@
+[
+  {
+    "nombre": "Benito",
+    "edad": "1 año",
+    "animal": "perro",
+    "color": "blanco",
+    "enfermedad": "otitis",
+    "fecha": "2026-01-14T23:51:35.086Z"
+  },
+  {
+    "nombre": "Julieta",
+    "edad": "6 años",
+    "animal": "perro",
+    "color": "amarillo",
+    "enfermedad": "Moquillo",
+    "fecha": "2026-01-14T23:51:35.086Z"
+  }
+]
